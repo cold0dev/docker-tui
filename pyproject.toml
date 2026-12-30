@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docker-tui"
+version = "0.1.0"
+description = "A terminal UI for managing Docker containers, images, volumes and networks"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+docker-tui = "docker_tui.app:main"
+
+[tool.setuptools]
+packages = ["docker_tui"]
